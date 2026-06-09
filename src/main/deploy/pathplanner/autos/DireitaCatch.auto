@@ -1,0 +1,86 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "path",
+          "data": {
+            "pathName": "DireitaBuscaPasso1"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "TurretTo225"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "AutoShoot"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "DireitaBuscaPasso2"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "DesceIntake"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "LigaIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "DireitaBuscaPasso3"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "DireitaBuscaPath4"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "TurretTo135"
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "named",
+                "data": {
+                  "name": "AutoShoot"
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "SobeIntake"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Direita",
+  "choreoAuto": false
+}

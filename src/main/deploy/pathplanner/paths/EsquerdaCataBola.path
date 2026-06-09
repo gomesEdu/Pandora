@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.6971611982881591,
+        "y": 5.969329529243937
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.944968173458818,
+        "y": 5.936288599221183
+      },
+      "isLocked": false,
+      "linkedName": "EsqDepotCatch"
+    },
+    {
+      "anchor": {
+        "x": 0.9467189728958629,
+        "y": 5.969329529243937
+      },
+      "prevControl": {
+        "x": 1.196718972895863,
+        "y": 5.969329529243937
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": "EsqCataBola"
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 1.0,
+    "maxAcceleration": 1.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": 178.87228374766357
+  },
+  "reversed": false,
+  "folder": "Esquerda",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": -179.2654789657452
+  },
+  "useDefaultConstraints": false
+}

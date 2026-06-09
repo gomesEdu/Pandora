@@ -1,0 +1,81 @@
+{
+  "version": "2025.0",
+  "command": {
+    "type": "sequential",
+    "data": {
+      "commands": [
+        {
+          "type": "named",
+          "data": {
+            "name": "DesceIntake"
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "LigaIntake"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "EsquerdaCatchPath"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "EsquerdaCataBola"
+          }
+        },
+        {
+          "type": "path",
+          "data": {
+            "pathName": "EsquerdaCatchDepFuelShoot"
+          }
+        },
+        {
+          "type": "parallel",
+          "data": {
+            "commands": [
+              {
+                "type": "sequential",
+                "data": {
+                  "commands": [
+                    {
+                      "type": "wait",
+                      "data": {
+                        "waitTime": 2.0
+                      }
+                    },
+                    {
+                      "type": "named",
+                      "data": {
+                        "name": "SobeIntake"
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "named",
+                "data": {
+                  "name": "AutoShoot"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "named",
+          "data": {
+            "name": "DesligaIntake"
+          }
+        }
+      ]
+    }
+  },
+  "resetOdom": true,
+  "folder": "Esquerda",
+  "choreoAuto": false
+}
