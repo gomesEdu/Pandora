@@ -130,6 +130,10 @@ public class ledSubsystem extends SubsystemBase {
     setAllHSV(h, s, v);
   }
 
+  private void snakeEffect(){
+    //hihihi
+  }
+
   // ===================== util =====================
 
   private static int clamp(int x, int lo, int hi) {
